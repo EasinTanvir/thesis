@@ -1,0 +1,55 @@
+You are building a system that learns:
+
+👉 Input: source code (func)
+👉 Output:
+
+0 = safe code
+1 = vulnerable code
+
+So your goal is:
+
+“Given new code, can my model detect if it’s vulnerable?”
+
+1. Load dataset
+You converted raw JSON into a table (DataFrame)
+
+2. Cleaning
+
+3. Separate input and output
+This is VERY IMPORTANT
+
+X = what model sees
+y = what model should predict
+
+
+4. Splitting the dataset
+
+This is the most important concept.
+
+First Split
+👉 You split into:
+
+70% → Train
+30% → Temporary (val + test)
+
+Second split
+
+👉 You split that 30% into:
+
+15% → Validation
+15% → Test
+
+
+
+
+
+Precision
+how many were actually positive?
+True Positives / (True Positives+False Positives)
+
+Recall
+Out of all real vulnerabilities, how many did we catch?”
+True Positives / (True Positives+False Negative)
+
+F1-Score
+What is the overall health of the model considering both Precision and Recall?
